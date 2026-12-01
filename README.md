@@ -46,6 +46,6 @@ python main.py
 
 The batch command automatically limits the largest image dimension to 3000 pixels, writes annotated images to `data/results/`, and generates `data/results/plant_counts.csv`.
 
-## Deployment Note
+## Deployed URL
 
-The Streamlit application is not directly deployable to Vercel's serverless runtime. Deploy its UI to a Streamlit-compatible host, or split it into a web frontend and an inference API hosted on a persistent Python service.
+https://vegetation-counts-mptovmfuvkujvx2hw6k9vt.streamlit.app/
