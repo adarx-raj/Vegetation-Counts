@@ -1,5 +1,7 @@
 numpy>=2.0,<3
-opencv-python>=4.10,<5
 scipy>=1.14,<2
 streamlit>=1.40,<2
-opencv-python-headless
+opencv-python-headless>=4.10,<5
+ultralytics
+Pillow
+pandas
